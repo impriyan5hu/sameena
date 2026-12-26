@@ -1,3 +1,3 @@
 # Sameena
 
-Contains `For Sameena.html`.
+Contains `index.html` (renamed from `For Sameena.html` for Vercel deployment).
